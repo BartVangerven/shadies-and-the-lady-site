@@ -76,7 +76,7 @@
       "meta.description": "Shadies & The Lady is een all-round Belgische pop/rock coverband uit Limburg. Wij spelen op trouwfeesten, festivals, privéfeesten, cafés en bedrijfsevents.",
       "meta.ogTitle": "Shadies & The Lady | Pop & Rock Coverband Limburg België",
       "meta.ogDescription": "Energetische live covers voor trouwfeesten, festivals, privéfeesten, cafés en bedrijfsevents.",
-      "meta.ogImageAlt": "Shadies & The Lady live op het podium",
+      "meta.ogImageAlt": "Logo van Shadies & The Lady",
 
       "brand.homeAria": "Shadies & The Lady – naar boven",
       "nav.toggleAria": "Open navigatiemenu",
@@ -95,7 +95,7 @@
       "hero.lead": "Energetische live covers voor trouwfeesten, festivals, cafés, privéfeesten en bedrijfsevents.",
       "hero.ctaPrimary": "Boek de Band",
       "hero.ctaSecondary": "Bekijk Optredens",
-      "hero.photoAlt": "Shadies & The Lady live op het podium",
+      "hero.photoAlt": "Het podium staat klaar voor Shadies & The Lady",
       "hero.listen": "Beluister onze teaser",
 
       "band.title": "Over de Band",
@@ -103,9 +103,9 @@
       "band.p2": "Met nummers uit verschillende decennia brengen we een mix van klassiekers, guilty pleasures, stevige rocksongs en moderne hits. We houden ervan om een publiek mee te nemen op een muzikale reis waarbij iedereen wel een nummer hoort dat herinneringen oproept.",
       "band.p3": "Of het nu een festival, trouwfeest, café of bedrijfsevent is, we staan op het podium met een doel: mensen een fantastische avond bezorgen. Samen zingen, dansen en genieten van live muziek – dat is waar Shadies & The Lady voor staat.",
       "band.membersTitle": "Bandleden",
-      "band.bio.diana": "Als kind kon Diana uren in de living staan meezingen met nummers van onder andere Clouseau, terwijl ze deed alsof ze op een podium stond.\n\nHet was dan ook niet verwonderlijk dat ze naar de muziekschool wilde. Als instrument koos ze voor saxofoon. Ook haar zang bleef ze verder ontwikkelen, onder andere door bij het kerkkoor te zingen en regelmatig de microfoon vast te nemen tijdens een karaokeavond.\n\nAls jongvolwassene kregen andere dingen voorrang en raakte muziek wat meer op de achtergrond. Het zingen beperkte zich vooral nog tot de momenten onder de douche.\n\nTot ze enkele jaren geleden haar passie voor muziek herontdekte. Ze besloot opnieuw volop voor haar kinderdroom te gaan en van zingen weer een belangrijk deel van haar leven te maken.\n\nHaar grootste passie blijft zang, maar onder het motto \"je bent nooit te oud om te leren\" besloot ze begin 2025 ook akoestische gitaar te leren spelen.\n\nWant stilzitten? Dat is duidelijk niets voor Diana.",
+      "band.placeholder": "Binnenkort meer",
       "band.bio.matthew": "Matthew ontdekte al op jonge leeftijd zijn liefde voor muziek aan de muziekschool. Zijn interesse verschoof al snel naar gitaar, aangewakkerd door bands als Ramones, Led Zeppelin en AC/DC. De klassieke lessen sloten echter steeds minder aan bij zijn muzikale smaak, die duidelijk richting rock en elektrische gitaar evolueerde. En eerlijk is eerlijk: als tiener had hij ook wel andere dingen aan zijn hoofd.\nDe gitaar verdween daarna bijna vijftien jaar uit beeld. Pas op zijn 28ste, dankzij zijn vader, vond Matthew de weg terug naar het instrument. Achteraf bekeken een van de beste beslissingen die hij ooit nam.\nSindsdien is gitaar spelen uitgegroeid tot een echte passie. Hij blijft voortdurend experimenteren met nieuwe sounds, technieken en materiaal, altijd op zoek naar dat beetje extra dat een nummer nog beter laat klinken. Die nieuwsgierigheid en liefde voor muziek hoor je terug in elk optreden van Shadies & The Lady.",
-      "band.bio.bart": "Bart ontdekte zijn passie voor gitaar dankzij Metallica en Disturbed. Later kwamen daar bands als Children of Bodom en AC/DC bij, met Angus Young en Alexi Laiho als zijn grote gitaarhelden. Hoewel metal en rock altijd zijn favoriete genres zijn gebleven, is hij door de jaren heen ook andere muziekstijlen meer gaan waarderen.\nNa een jaartje gitaarles belandde de gitaar jarenlang in de hoek door studies, een doctoraat en een drukke carrière. Dankzij een collega en zangeres Diana vond hij de muzikale vonk terug.\nOp het podium speelt Bart het liefst op ESP/LTD- en Gibson-gitaren. Digitale versterkers? Geen probleem. Over één ding is hij echter onwrikbaar: een Fender zal je hem niet snel zien bespelen.",
+      "band.bio.bart": "Bart ontdekte zijn passie voor gitaar dankzij Metallica en Disturbed. Later kwamen daar bands als Children of Bodom en AC/DC bij, met Angus Young en Alexi Laiho als zijn grote gitaarhelden. Hoewel metal en rock altijd zijn favoriete genres zijn gebleven, is hij door de jaren heen ook andere muziekstijlen meer gaan waarderen.\nNa een jaartje gitaarles belandde de gitaar jarenlang in de hoek door studies, een doctoraat en een drukke carrière. Dankzij een collega vond hij de muzikale vonk terug.\nOp het podium speelt Bart het liefst op ESP/LTD- en Gibson-gitaren. Digitale versterkers? Geen probleem. Over één ding is hij echter onwrikbaar: een Fender zal je hem niet snel zien bespelen.",
       "band.bio.dirk": "Dirk belandde dankzij zijn moeder, die zelf uit een muzikale familie komt, al op jonge leeftijd in de muziekschool. Op zijn twaalfde moest hij een instrument kiezen en kwam hij eerder toevallig bij gitaar terecht. Al snel bleek echter dat klassieke gitaarlessen niets voor hem waren. Veel te braaf, veel te saai.\nMet een Guitar for Dummies-boek uit de bibliotheek leerde hij zichzelf verder spelen, helemaal op zijn eigen manier. Toen zijn eerste band nog een bassist zocht en er niemand anders kandidaat was, nam Dirk die rol op zich. Wat begon als een praktische oplossing, groeide uit tot een blijvende passie.\nVandaag vormt hij met zijn bas het stevige fundament van Shadies & The Lady. Recent verruilde hij zijn vertrouwde Yamaha voor een Sandberg California TM4, waarmee hij elke groove met plezier neerzet.",
       "band.bio.philippe": "Philippe wist al op jonge leeftijd dat ritme zijn ding was. Gewapend met pollepels, Dash-tonnen en een flinke portie fantasie bouwde hij als zesjarige zijn eerste drumstel. Tijdens optredens keek hij niet naar de zanger of gitarist, maar uitsluitend naar de drummer. Zijn ouders beseften al snel dat de woonkamer geen concertzaal was en investeerden in een echt drumstel.\nDie passie bracht hem naar de muziekacademie van Mol, waar hij slagwerk studeerde. Een internationale carrière zat er uiteindelijk niet in, maar zijn liefde voor muziek, het podium en een stevige portie pop en rock is sindsdien alleen maar gegroeid.\nVandaag is Philippe de drijvende kracht achter het ritme van Shadies & The Lady. Geef hem een drumstel, een spotlight en een enthousiast publiek, en hij voelt zich helemaal in zijn element.\nAll-time favorite: Purple Rain – Prince",
 
@@ -153,7 +153,6 @@
       "gallery.photo2": "Ons werkstation",
       "gallery.photo3": "Matthew laat de gitaar knallen",
       "gallery.photo4": "Philippe gaat los op de drums",
-      "gallery.photo5": "Diana zingt haar hart uit haar lijf",
       "gallery.photo6": "Bart trekt zijn gitaargezichten",
       "gallery.photo7": "Dirk houdt de groove strak",
 
@@ -218,7 +217,7 @@
       "meta.description": "Shadies & The Lady is an all-round Belgian pop/rock cover band from Limburg. We play at weddings, festivals, private parties, pubs, and corporate events.",
       "meta.ogTitle": "Shadies & The Lady | Pop & Rock Cover Band Limburg Belgium",
       "meta.ogDescription": "Energetic live covers for weddings, festivals, private parties, pubs, and corporate events.",
-      "meta.ogImageAlt": "Shadies & The Lady live on stage",
+      "meta.ogImageAlt": "Shadies & The Lady logo",
 
       "brand.homeAria": "Shadies & The Lady – back to top",
       "nav.toggleAria": "Open navigation menu",
@@ -237,7 +236,7 @@
       "hero.lead": "Energetic live covers for weddings, festivals, pubs, private parties, and corporate events.",
       "hero.ctaPrimary": "Book the Band",
       "hero.ctaSecondary": "See Upcoming Gigs",
-      "hero.photoAlt": "Shadies & The Lady live on stage",
+      "hero.photoAlt": "The stage is set for Shadies & The Lady",
       "hero.listen": "Listen to our teaser",
 
       "band.title": "About the Band",
@@ -245,9 +244,9 @@
       "band.p2": "We draw from several decades of music, mixing classics, guilty pleasures, powerful rock songs, and modern hits. We love taking an audience on a musical journey where everyone hears a song that brings back a memory.",
       "band.p3": "Whether it is a festival, wedding, pub, or corporate event, we take the stage with one goal: giving people a fantastic evening. Singing along, dancing, and enjoying live music together — that is what Shadies & The Lady is all about.",
       "band.membersTitle": "Band Members",
-      "band.bio.diana": "As a child, Diana could spend hours singing along to songs by Clouseau and other artists in the living room, pretending she was on stage.\n\nIt was no surprise, then, that she wanted to attend music school. She chose the saxophone as her instrument, while continuing to develop her singing by performing with the church choir and regularly taking the microphone at karaoke nights.\n\nAs a young adult, other things took priority and music gradually moved into the background. Singing was mostly limited to shower performances.\n\nThat changed a few years ago, when she rediscovered her passion for music. She decided to pursue her childhood dream wholeheartedly and make singing an important part of her life again.\n\nSinging remains her greatest passion, but guided by the motto \"you are never too old to learn\", she also took up acoustic guitar at the beginning of 2025.\n\nBecause sitting still? That is clearly not Diana's style.",
+      "band.placeholder": "More soon",
       "band.bio.matthew": "Matthew discovered his love of music at music school from a young age. His interest quickly shifted towards guitar, sparked by bands like the Ramones, Led Zeppelin, and AC/DC. Classical lessons, however, felt less and less aligned with his musical taste, which was clearly heading towards rock and electric guitar. And honestly, as a teenager he had plenty of other things on his mind too.\nThe guitar then disappeared from his life for almost fifteen years. It was not until he was 28, thanks to his father, that Matthew found his way back to the instrument — in hindsight, one of the best decisions he ever made.\nSince then, playing guitar has grown into a real passion. He constantly experiments with new sounds, techniques, and gear, always looking for that little extra that makes a song sound even better. That curiosity and love of music comes through in every performance by Shadies & The Lady.",
-      "band.bio.bart": "Bart discovered his passion for guitar through Metallica and Disturbed. He later added bands like Children of Bodom and AC/DC to the mix, with Angus Young and Alexi Laiho as his guitar heroes. While metal and rock have always been his favourite genres, over the years he has come to appreciate other styles of music too.\nAfter a year of guitar lessons, the guitar gathered dust for years as studies, a doctorate, and a busy career took over. It was thanks to a colleague and singer Diana that he rediscovered the musical spark.\nOn stage, Bart favours ESP/LTD and Gibson guitars. Digital amps? No problem. But there is one thing he is firm about: you won't catch him playing a Fender any time soon.",
+      "band.bio.bart": "Bart discovered his passion for guitar through Metallica and Disturbed. He later added bands like Children of Bodom and AC/DC to the mix, with Angus Young and Alexi Laiho as his guitar heroes. While metal and rock have always been his favourite genres, over the years he has come to appreciate other styles of music too.\nAfter a year of guitar lessons, the guitar gathered dust for years as studies, a doctorate, and a busy career took over. It was thanks to a colleague that he rediscovered the musical spark.\nOn stage, Bart favours ESP/LTD and Gibson guitars. Digital amps? No problem. But there is one thing he is firm about: you won't catch him playing a Fender any time soon.",
       "band.bio.dirk": "Thanks to his mother, who comes from a musical family herself, Dirk found his way to music school at a young age. At twelve, he had to choose an instrument and ended up with guitar somewhat by chance. It quickly became clear, however, that classical guitar lessons were not for him. Too well-behaved, too dull.\nArmed with a Guitar for Dummies book from the library, he taught himself to play in his own way. When his first band needed a bassist and no one else volunteered, Dirk stepped up. What started as a practical solution grew into a lasting passion.\nToday he forms the solid foundation of Shadies & The Lady with his bass. He recently traded his trusty Yamaha for a Sandberg California TM4, laying down every groove with a smile.",
       "band.bio.philippe": "Philippe knew from an early age that rhythm was his thing. Armed with wooden spoons, washing powder tubs, and a healthy dose of imagination, he built his first drum kit at the age of six. At live shows, he never watched the singer or guitarist — his eyes were always on the drummer. His parents quickly realised the living room was not a concert hall and invested in a real drum kit.\nThat passion took him to the music academy in Mol, where he studied percussion. An international career was not to be, but his love of music, the stage, and a solid dose of pop and rock has only grown since.\nToday, Philippe is the driving force behind the rhythm of Shadies & The Lady. Give him a drum kit, a spotlight, and an enthusiastic crowd, and he is completely in his element.\nAll-time favourite: Purple Rain – Prince",
 
@@ -295,7 +294,6 @@
       "gallery.photo2": "Our work station",
       "gallery.photo3": "Matthew rocking the guitar",
       "gallery.photo4": "Philippe rocking the drums",
-      "gallery.photo5": "Diana singing her heart out",
       "gallery.photo6": "Bart making guitar faces",
       "gallery.photo7": "Dirk keeping the groove",
 

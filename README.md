@@ -154,9 +154,11 @@ To replace or add a recording:
 
 ## Images
 
-- Hero photo: `assets/images/band-live-960.webp`, `-1600.webp` and `-2048.webp`
-  (three sizes of the same photo; the browser picks the right one)
-- Social share preview: `assets/images/social-preview-band.jpg` (1200x630)
+- Hero photo: `assets/images/live-moments-1001.jpg`, with `live-moments-1001-thumb.webp`
+  for small screens (also used in the gallery; the browser picks the right size)
+- Social share preview: `assets/images/social-preview-logo.png` (1200x630)
+- Placeholder card in the band section: zooms in on the silhouette in
+  `Shadies-and-the-lady.svg`
 - Gallery photos: each photo has a small `-thumb.webp` version shown in the grid
   (about 800px, 20-60 KB) and the original JPG, which opens in the lightbox. When
   adding a photo, add both and set `src` to the thumbnail and `data-full` to the JPG.
